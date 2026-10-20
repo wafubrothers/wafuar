@@ -366,8 +366,23 @@
                         </div>
                     </section>
                     <br />
+                    <div class="lg:grid lg:grid-cols-[12rem_minmax(0,1fr)] lg:gap-8 xl:gap-10 items-start">
+                        <aside class="mb-8 lg:mb-0 lg:sticky lg:top-24 z-10" aria-label="تصنيفات المقالات التقنية">
+                            <div class="bg-gray-50 border border-gray-200 rounded-lg p-3">
+                                <h3 class="px-3 pt-2 pb-3 text-base font-bold text-gray-900">
+                                    <i class="fa fa-folder-open text-primary ml-2" aria-hidden="true"></i>تصنيفات المقالات
+                                </h3>
+                                <div class="grid grid-cols-2 sm:grid-cols-4 lg:grid-cols-1 gap-2" role="group" aria-label="تصفية المقالات التقنية">
+                                    <button type="button" data-article-filter="all" aria-pressed="true" class="article-filter w-full px-4 py-2.5 text-sm text-right font-medium text-white bg-primary border border-primary rounded-md hover:bg-secondary hover:text-white hover:border-secondary transition-colors">جميع المقالات</button>
+                                    <button type="button" data-article-filter="knowledge" aria-pressed="false" class="article-filter w-full px-4 py-2.5 text-sm text-right font-medium text-gray-600 bg-white border border-gray-200 rounded-md hover:bg-secondary hover:text-white hover:border-secondary transition-colors">المعرفة الأساسية</button>
+                                    <button type="button" data-article-filter="selection" aria-pressed="false" class="article-filter w-full px-4 py-2.5 text-sm text-right font-medium text-gray-600 bg-white border border-gray-200 rounded-md hover:bg-secondary hover:text-white hover:border-secondary transition-colors">اختيار المعدات</button>
+                                    <button type="button" data-article-filter="qa" aria-pressed="false" class="article-filter w-full px-4 py-2.5 text-sm text-right font-medium text-gray-600 bg-white border border-gray-200 rounded-md hover:bg-secondary hover:text-white hover:border-secondary transition-colors">أسئلة وأجوبة</button>
+                                </div>
+                                <p id="article-filter-status" class="px-3 pt-4 pb-2 text-xs text-gray-500" aria-live="polite"></p>
+                            </div>
+                        </aside>
                     <!-- 技术文章部分 -->
-                    <div id="articles" class="mb-20 scroll-mt-20">
+                    <div id="articles" class="mb-20 scroll-mt-20 min-w-0">
                         <div class="flex flex-wrap items-center justify-between mb-10">
                             <h3 class="text-2xl md:text-3xl font-bold text-dark flex items-center">
                                 <i class="fas fa-file-alt mr-3 text-primary"></i> المقالات التقنية
@@ -377,7 +392,23 @@
     
                         <!-- 列表样式 -->
                        
-                        <div class="space-y-6">
+                        <div id="article-list" class="space-y-6">
+                            <a href="./faq/T-art-33.html"
+                                class="flex flex-col md:flex-row bg-white rounded-xl shadow-md hover:shadow-lg overflow-hidden transition-shadow group">
+                                <div class="md:w-1/3 w-full">
+                                    <img src="./images/services/faq/faq_3.jpg" alt="فني WAFU Brothers يصون معدات اختبار إحكام الهواء"
+                                        class="w-full h-48 object-cover group-hover:scale-105 transition-transform duration-300" loading="lazy">
+                                </div>
+                                <div class="p-5 md:w-2/3 flex flex-col justify-between">
+                                    <div>
+                                        <div class="flex items-center mb-2"><span class="text-xs text-gray-400">17 أكتوبر 2026</span></div>
+                                        <h4 class="text-lg font-semibold text-gray-800 group-hover:text-primary mb-2 line-clamp-2" title="كيف تقارن أسعار أجهزة اختبار إحكام الهواء؟ التكلفة وخدمة ما بعد البيع لدى العلامات المستوردة والمعدات منخفضة السعر وWAFU Brothers">
+                                            كيف تقارن <strong class="text-blue-600">أسعار أجهزة اختبار إحكام الهواء</strong>؟ التكلفة وخدمة ما بعد البيع لدى العلامات المستوردة والمعدات منخفضة السعر وWAFU Brothers
+                                        </h4>
+                                        <p class="text-sm text-gray-600 line-clamp-2">مقارنة بين أنماط الموردين من حيث سعر الشراء والتخصيص وتكامل خط الإنتاج وسرعة الاستجابة والترقية، مع توضيح ميزة WAFU Brothers في السعر والخدمة.</p>
+                                    </div>
+                                </div>
+                            </a>
                             <!-- 最新 -->
                             <a href="./faq/T-art-32.html"
                                 class="flex flex-col md:flex-row bg-white rounded-xl shadow-md hover:shadow-lg overflow-hidden transition-shadow group">
@@ -391,7 +422,7 @@
                                         <div class="flex items-center mb-2">
                                             <span class="text-xs text-gray-400">12 أكتوبر 2026</span>
                                         </div>
-                                        <h4 class="text-lg font-semibold text-gray-800 group-hover:text-primary mb-2">
+                                        <h4 class="text-lg font-semibold text-gray-800 group-hover:text-primary mb-2 line-clamp-2" title="كيف تختار طريقة اختبار إحكام الهواء: الضغط المباشر أم الضغط التفاضلي؟">
                                             كيف تختار <strong class="text-blue-600">طريقة اختبار إحكام الهواء</strong>: <strong class="text-blue-600">الضغط المباشر</strong> أم <strong class="text-blue-600">الضغط التفاضلي</strong>؟
                                         </h4>
                                         <p class="text-sm text-gray-600 line-clamp-2">
@@ -414,7 +445,7 @@
                                      <div class="flex items-center mb-2"> 
                                          <span class="text-xs text-gray-400">10 سبتمبر 2026</span> 
                                      </div> 
-                                     <h4 class="text-lg font-semibold text-gray-800 group-hover:text-primary mb-2"> 
+                                     <h4 class="text-lg font-semibold text-gray-800 group-hover:text-primary mb-2 line-clamp-2" title="جهاز اختبار إحكام الهواء هل يمكنه أيضًا إجراء اختبار تسرب الفراغ؟ مبدأ وتطبيق اختبار الضغط السلبي بالفراغ">
 
                                         <strong class="text-blue-600">جهاز اختبار إحكام الهواء</strong> هل يمكنه أيضًا إجراء <strong class="text-blue-600">اختبار تسرب الفراغ</strong>؟ مبدأ وتطبيق <strong class="text-blue-600">اختبار الضغط السلبي</strong> بالفراغ
                          
@@ -440,7 +471,7 @@
                                             <span class="text-xs text-gray-400">11 أغسطس 2026</span>
                                         </div>
                             
-                                        <h4 class="text-lg font-semibold text-gray-800 group-hover:text-primary mb-2">
+                                        <h4 class="text-lg font-semibold text-gray-800 group-hover:text-primary mb-2 line-clamp-2" title="كيف يتم اختبار إحكام المنتجات المقاومة للماء؟ تحليل شامل لطرق الاختبار الشائعة والإجراءات والمعدات المستخدمة">
                                         
                                             كيف يتم اختبار إحكام المنتجات <strong class="text-blue-600">المقاومة للماء</strong>؟ تحليل شامل لطرق الاختبار
                                             الشائعة والإجراءات والمعدات
@@ -476,7 +507,7 @@
                                             <span class="text-xs text-gray-400">18 يونيو 2026</span>
                                         </div>
                             
-                                        <h4 class="text-lg font-semibold text-gray-800 group-hover:text-primary mb-2">
+                                        <h4 class="text-lg font-semibold text-gray-800 group-hover:text-primary mb-2 line-clamp-2" title="هل تعرف حقًا جميع مجالات تطبيق جهاز اختبار التسرب الهوائي؟">
 
                                             هل تعرف حقًا جميع مجالات تطبيق <strong class="text-blue-600">جهاز اختبار التسرب الهوائي</strong>؟
                     
@@ -514,7 +545,7 @@
                                             <span class="text-xs text-gray-400">15 يونيو 2026</span>
                                         </div>
                             
-                                        <h4 class="text-lg font-semibold text-gray-800 group-hover:text-primary mb-2">
+                                        <h4 class="text-lg font-semibold text-gray-800 group-hover:text-primary mb-2 line-clamp-2" title="هل كانت هذه المتطلبات التي يطرحها العملاء في الواقع كلها تتعلق بـاختبار التسرب؟ تعرّف على أكثر من 15 تسمية صناعية شائعة لـجهاز اختبار التسرب في مقال واحد">
                                             هل كانت هذه المتطلبات التي يطرحها العملاء في الواقع كلها تتعلق بـ<strong class="text-blue-600">اختبار
                                                 التسرب</strong>؟ تعرّف على أكثر من 15 تسمية صناعية شائعة لـ<strong class="text-blue-600">جهاز اختبار
                                                 التسرب</strong> في مقال واحد
@@ -534,7 +565,6 @@
                             </a>
                             <a href="./faq/T-art-27.html"
                                 class="flex flex-col md:flex-row bg-white rounded-xl shadow-md hover:shadow-lg overflow-hidden transition-shadow group">
-                                <div class="space-y-6">
                             
                                     <div class="md:w-1/3 w-full">
                                         <img src="/images/services/faq/f27/cover.jpg" alt="اختبار إحكام الهواء: هل هو ضرورة أساسية أم مبالغة في مراقبة الجودة؟"
@@ -545,7 +575,7 @@
                                             <div class="flex items-center mb-2">
                                                 <span class="text-xs text-gray-400">26 مايو 2026</span>
                                             </div>
-                                            <h4 class="text-lg font-semibold text-gray-800 group-hover:text-primary mb-2">
+                                            <h4 class="text-lg font-semibold text-gray-800 group-hover:text-primary mb-2 line-clamp-2" title="اختبار إحكام الهواء: هل هو ضرورة أساسية أم مبالغة في مراقبة الجودة？">
                                                 <strong class="text-blue-600">اختبار إحكام الهواء</strong>: هل هو ضرورة أساسية أم مبالغة في مراقبة الجودة？
                     
                                             </h4>
@@ -564,7 +594,6 @@
                             </a>
                             <a href="./faq/T-art-26.html"
                                 class="flex flex-col md:flex-row bg-white rounded-xl shadow-md hover:shadow-lg overflow-hidden transition-shadow group">
-                                <div class="space-y-6">
                             
                                     <div class="md:w-1/3 w-full">
                                         <img src="../images/services/faq/f26/product.jpg" alt="مشعّات التبريد المائي للخوادم"
@@ -575,7 +604,7 @@
                                             <div class="flex items-center mb-2">
                                                 <span class="text-xs text-gray-400">20 أبريل 2026</span>
                                             </div>
-                                            <h4 class="text-lg font-semibold text-gray-800 group-hover:text-primary mb-2">
+                                            <h4 class="text-lg font-semibold text-gray-800 group-hover:text-primary mb-2 line-clamp-2" title="اختبار إحكام الهواء اختراق جديد: تطبيق مشعّات التبريد المائي للخوادم">
                                                 <strong class="text-blue-600">اختبار إحكام الهواء</strong> اختراق جديد: تطبيق <strong
                                                     class="text-blue-600">مشعّات التبريد المائي للخوادم</strong>
                                             </h4>
@@ -597,7 +626,6 @@
                             </a>
                             <a href="./faq/T-art-25.html"
                                 class="flex flex-col md:flex-row bg-white rounded-xl shadow-md hover:shadow-lg overflow-hidden transition-shadow group">
-                                <div class="space-y-6">
                             
                                     <div class="md:w-1/3 w-full">
                                         <img src="../images/solu/car/solu-car8.jpg" alt="عينة اختبار هيكل بطارية الطاقة الجديدة"
@@ -608,7 +636,7 @@
                                             <div class="flex items-center mb-2">
                                                 <span class="text-xs text-gray-400">28 مارس 2026</span>
                                             </div>
-                                            <h4 class="text-lg font-semibold text-gray-800 group-hover:text-primary mb-2">
+                                            <h4 class="text-lg font-semibold text-gray-800 group-hover:text-primary mb-2 line-clamp-2" title="اختبار إحكام بطاريات الطاقة الجديدة الورقة البيضاء: خط الأمان الأساسي وثورة الكفاءة">
                             
                             
                                                 <strong class="text-blue-600">اختبار إحكام بطاريات الطاقة الجديدة</strong> الورقة البيضاء: خط الأمان
@@ -628,7 +656,6 @@
                             </a>
                             <a href="./faq/T-art-24.html"
                                 class="flex flex-col md:flex-row bg-white rounded-xl shadow-md hover:shadow-lg overflow-hidden transition-shadow group">
-                                <div class="space-y-6">
                             
                                     <div class="md:w-1/3 w-full">
                                         <img src="./images/services/faq/f24/sensor.webp" alt="مستشعر مخصص من WAFU Brothers لعلامة رائدة في الصناعة"
@@ -639,7 +666,7 @@
                                             <div class="flex items-center mb-2">
                                                 <span class="text-xs text-gray-400">25 مارس 2026</span>
                                             </div>
-                                            <h4 class="text-lg font-semibold text-gray-800 group-hover:text-primary mb-2">
+                                            <h4 class="text-lg font-semibold text-gray-800 group-hover:text-primary mb-2 line-clamp-2" title="كيف تختار جهاز اختبار التسرب؟ 5 معايير رئيسية تحدد دقة الاختبار">
                             
                                                 كيف تختار <strong class="text-blue-600">جهاز اختبار التسرب</strong>؟ 5 معايير رئيسية تحدد <strong
                                                     class="text-blue-600">دقة الاختبار</strong>
@@ -657,7 +684,6 @@
                             </a>
                             <a href="./faq/T-art-23.html"
                                 class="flex flex-col md:flex-row bg-white rounded-xl shadow-md hover:shadow-lg overflow-hidden transition-shadow group">
-                                <div class="space-y-6">
                             
                                     <div class="md:w-1/3 w-full">
                                         <img src="./images/services/faq/f23/flowMethod.webp" alt="مخطط مبدأ طريقة اختبار التسرب بالتدفق"
@@ -668,7 +694,7 @@
                                             <div class="flex items-center mb-2">
                                                 <span class="text-xs text-gray-400">14 مارس 2026</span>
                                             </div>
-                                            <h4 class="text-lg font-semibold text-gray-800 group-hover:text-primary mb-2">
+                                            <h4 class="text-lg font-semibold text-gray-800 group-hover:text-primary mb-2 line-clamp-2" title="تحليل شامل لمبدأ عمل جهاز اختبار إحكام التسرب">
                                                 تحليل شامل لمبدأ عمل <strong class="text-blue-600">جهاز اختبار إحكام التسرب</strong>
                                             </h4>
                                             <p class="text-sm text-gray-600 line-clamp-2">
@@ -685,7 +711,6 @@
                             </a>
                             <a href="./faq/T-art-21.html"
                                 class="flex flex-col md:flex-row bg-white rounded-xl shadow-md hover:shadow-lg overflow-hidden transition-shadow group">
-                                <div class="space-y-6">
                         
                                     <div class="md:w-1/3 w-full">
                                         <img src="./images/services/faq/f21/devices.webp" alt="جهاز اختبار إحكام الهواء من WAFU Brothers"
@@ -697,7 +722,7 @@
                                             <div class="flex items-center mb-2">
                                                 <span class="text-xs text-gray-400">29 يناير 2026</span>
                                             </div>
-                                            <h4 class="text-lg font-semibold text-gray-800 group-hover:text-primary mb-2">
+                                            <h4 class="text-lg font-semibold text-gray-800 group-hover:text-primary mb-2 line-clamp-2" title="ما هو بالضبط جهاز اختبار مقاومة الماء؟">
                                                 ما هو بالضبط <strong class="text-blue-600">جهاز اختبار مقاومة الماء</strong>؟
                                             </h4>
                                             <p class="text-sm text-gray-600 line-clamp-2">
@@ -712,7 +737,6 @@
 
                             <a href="./faq/T-art-20.html"
                                 class="flex flex-col md:flex-row bg-white rounded-xl shadow-md hover:shadow-lg overflow-hidden transition-shadow group">
-                                <div class="space-y-6">
                             
                                     <div class="md:w-1/3 w-full">
                                         <img src="./images/services/faq/faq_3.jpg" alt="خط إنتاج أجهزة اختبار التسرب الهوائي WAFU Brothers"
@@ -723,7 +747,7 @@
                                             <div class="flex items-center mb-2">
                                                 <span class="text-xs text-gray-400">30 ديسمبر 2025</span>
                                             </div>
-                                            <h4 class="text-lg font-semibold text-gray-800 group-hover:text-primary mb-2">
+                                            <h4 class="text-lg font-semibold text-gray-800 group-hover:text-primary mb-2 line-clamp-2" title="لا تركز فقط على السعر، مصنع جهاز اختبار التسرب الهوائي القيمة الأساسية هنا">
                                                 لا تركز فقط على <strong>السعر</strong>، <strong class="text-blue-600">مصنع جهاز اختبار التسرب
                                                     الهوائي</strong> القيمة <strong>الأساسية</strong> هنا
                                             </h4>
@@ -749,7 +773,7 @@
                                         <div class="flex items-center mb-2">
                                             <span class="text-xs text-gray-400">سبتمبر 23, 2025</span>
                                         </div>
-                                        <h4 class="text-lg font-semibold text-gray-800 group-hover:text-primary mb-2">
+                                        <h4 class="text-lg font-semibold text-gray-800 group-hover:text-primary mb-2 line-clamp-2" title="الاختبار التقليدي مقابل الاختبار الحديث لمقاومة الماء في الهواتف الذكية">
                                             الاختبار التقليدي مقابل <strong class="text-blue-600">الاختبار الحديث لمقاومة
                                                 الماء</strong> في الهواتف الذكية
                                         </h4>
@@ -771,7 +795,6 @@
                                 </div>
                             </a>
     
-                            <div class="space-y-6">
                                 <a href="./faq/T-art-18.html"
                                     class="flex flex-col md:flex-row bg-white rounded-xl shadow-md hover:shadow-lg overflow-hidden transition-shadow group">
                                     <div class="md:w-1/3 w-full">
@@ -784,7 +807,7 @@
                                             <div class="flex items-center mb-2">
                                                 <span class="text-xs text-gray-400">سبتمبر 13, 2025</span>
                                             </div>
-                                            <h4 class="text-lg font-semibold text-gray-800 group-hover:text-primary mb-2">
+                                            <h4 class="text-lg font-semibold text-gray-800 group-hover:text-primary mb-2 line-clamp-2" title="دليل شراء أداة اختبار التسرب: خمس مؤشرات رئيسية لا يمكنك تجاهلها">
                                                 دليل شراء <strong class="text-blue-600">أداة اختبار التسرب</strong>: خمس
                                                 مؤشرات رئيسية لا يمكنك تجاهلها
                                             </h4>
@@ -813,7 +836,7 @@
                                             <div class="flex items-center mb-2">
                                                 <span class="text-xs text-gray-400">29 أغسطس 2025</span>
                                             </div>
-                                            <h4 class="text-lg font-semibold text-gray-800 group-hover:text-primary mb-2">
+                                            <h4 class="text-lg font-semibold text-gray-800 group-hover:text-primary mb-2 line-clamp-2" title="من خلال حالة اختبار تسرب الهاتف الذكي، تعرف على مبدأ عمل جهاز اختبار التسرب في ثوانٍ معدودة">
                                                 من خلال حالة اختبار تسرب الهاتف الذكي، تعرف على مبدأ عمل <strong class="text-blue-600">جهاز اختبار
                                                     التسرب</strong> في ثوانٍ معدودة
                                             </h4>
@@ -841,7 +864,7 @@
                                             <div class="flex items-center mb-2">
                                                 <span class="text-xs text-gray-400">يوليو 2, 2025</span>
                                             </div>
-                                            <h4 class="text-lg font-semibold text-gray-800 group-hover:text-primary mb-2">
+                                            <h4 class="text-lg font-semibold text-gray-800 group-hover:text-primary mb-2 line-clamp-2" title="لماذا أصبح جهاز اختبار عدم نفاذ الهواء الأداة الأساسية لمراقبة الجودة في التصنيع الصناعي؟">
                                                 لماذا أصبح جهاز اختبار عدم نفاذ الهواء الأداة الأساسية لمراقبة الجودة في
                                                 التصنيع الصناعي؟
                                             </h4>
@@ -871,7 +894,7 @@
                                             <div class="flex items-center mb-2">
                                                 <span class="text-xs text-gray-400">يوليو 15, 2025</span>
                                             </div>
-                                            <h4 class="text-lg font-semibold text-gray-800 group-hover:text-primary mb-2">
+                                            <h4 class="text-lg font-semibold text-gray-800 group-hover:text-primary mb-2 line-clamp-2" title="الإنذار المبكر للتسرب الدقيق : التطبيقات الإبداعية والاتجاهات المستقبلية لأجهزة اختبار عدم نفاذ الهواء عالية الدقة">
                                                 الإنذار المبكر للتسرب الدقيق <strong class="text-blue-600">: التطبيقات
                                                     الإبداعية والاتجاهات المستقبلية لأجهزة اختبار عدم نفاذ الهواء عالية
                                                     الدقة</strong>
@@ -898,7 +921,7 @@
                                             <div class="flex items-center mb-2">
                                                 <span class="text-xs text-gray-400">يوليو 15, 2025</span>
                                             </div>
-                                            <h4 class="text-lg font-semibold text-gray-800 group-hover:text-primary mb-2">
+                                            <h4 class="text-lg font-semibold text-gray-800 group-hover:text-primary mb-2 line-clamp-2" title="كيف يبني اختبار عدم نفاذ الهواء درعًا قويًا للموثوقية للمنتجات الإلكترونية">
                                                 كيف يبني اختبار عدم نفاذ الهواء درعًا قويًا للموثوقية للمنتجات الإلكترونية
                                             </h4>
                                             <p class="text-sm text-gray-600 line-clamp-3">
@@ -928,7 +951,7 @@
                                             <div class="flex items-center mb-2">
                                                 <span class="text-xs text-gray-400">يوليو 15, 2025</span>
                                             </div>
-                                            <h4 class="text-lg font-semibold text-gray-800 group-hover:text-primary mb-2">
+                                            <h4 class="text-lg font-semibold text-gray-800 group-hover:text-primary mb-2 line-clamp-2" title="حل تحديات مقاومة الماء لمحرك اللفة! كشفت WAFU Brothers عن 3 تقنيات اختبار أساسية">
                                                 حل تحديات مقاومة الماء لمحرك اللفة! كشفت WAFU Brothers عن 3 تقنيات اختبار
                                                 أساسية
                                             </h4>
@@ -959,7 +982,7 @@
                                             <div class="flex items-center mb-2">
                                                 <span class="text-xs text-gray-400">يوليو 14, 2025</span>
                                             </div>
-                                            <h4 class="text-lg font-semibold text-gray-800 group-hover:text-primary mb-2">
+                                            <h4 class="text-lg font-semibold text-gray-800 group-hover:text-primary mb-2 line-clamp-2" title="تقود WAFU Brothers عصر الاختبار الذكي بالذكاء الاصطناعي: حلول عدم نفاذ الهواء الفعالة والدقيقة">
                                                 تقود WAFU Brothers عصر الاختبار الذكي بالذكاء الاصطناعي: حلول عدم نفاذ
                                                 الهواء الفعالة والدقيقة
                                             </h4>
@@ -988,7 +1011,7 @@
                                             <div class="flex items-center mb-2">
                                                 <span class="text-xs text-gray-400">يوليو 14, 2025</span>
                                             </div>
-                                            <h4 class="text-lg font-semibold text-gray-800 group-hover:text-primary mb-2">
+                                            <h4 class="text-lg font-semibold text-gray-800 group-hover:text-primary mb-2 line-clamp-2" title="إعادة العمل المتكررة في اختبارات الإحكام؟ الجذر يكمن في نظام الاختبار! تظهر لك WAFU Brothers كيفية إصلاحه">
                                                 إعادة العمل المتكررة في اختبارات الإحكام؟ الجذر يكمن في نظام الاختبار! تظهر
                                                 لك WAFU Brothers كيفية إصلاحه
                                             </h4>
@@ -1016,7 +1039,7 @@
                                             <div class="flex items-center mb-2">
                                                 <span class="text-xs text-gray-400">مايو 12, 2025</span>
                                             </div>
-                                            <h4 class="text-lg font-semibold text-gray-800 group-hover:text-primary mb-2">
+                                            <h4 class="text-lg font-semibold text-gray-800 group-hover:text-primary mb-2 line-clamp-2" title="كيفية اختيار جهاز اختبار عدم نفاذ الهواء؟ تشرح WAFU Brothers مبادئ الضغط المباشر، والضغط التفاضلي، والنوع التدفقي">
                                                 كيفية اختيار جهاز اختبار عدم نفاذ الهواء؟ تشرح WAFU Brothers مبادئ الضغط
                                                 المباشر، والضغط التفاضلي، والنوع التدفقي
                                             </h4>
@@ -1043,7 +1066,7 @@
                                             <div class="flex items-center mb-2">
                                                 <span class="text-xs text-gray-400">أغسطس 20, 2025</span>
                                             </div>
-                                            <h4 class="text-lg font-semibold text-gray-800 group-hover:text-primary mb-2">
+                                            <h4 class="text-lg font-semibold text-gray-800 group-hover:text-primary mb-2 line-clamp-2" title="من اختبارات الماء إلى اختبارات الهواء: أحدثت WAFU Brothers ثورة في كشف الإحكام ومقاومة الماء">
                                                 من اختبارات الماء إلى اختبارات الهواء: أحدثت WAFU Brothers ثورة في كشف
                                                 الإحكام ومقاومة الماء
                                             </h4>
@@ -1074,7 +1097,7 @@
                                             <div class="flex items-center mb-2">
                                                 <span class="text-xs text-gray-400">أغسطس 19, 2025</span>
                                             </div>
-                                            <h4 class="text-lg font-semibold text-gray-800 group-hover:text-primary mb-2">
+                                            <h4 class="text-lg font-semibold text-gray-800 group-hover:text-primary mb-2 line-clamp-2" title="كيف تؤثر العوامل البيئية على اختبار عدم نفاذ الهواء؟">
                                                 كيف تؤثر العوامل البيئية على اختبار عدم نفاذ الهواء؟
                                             </h4>
                                             <p class="text-sm text-gray-600 line-clamp-3">
@@ -1104,7 +1127,7 @@
                                             <div class="flex items-center mb-2">
                                                 <span class="text-xs text-gray-400">يوليو 6, 2025</span>
                                             </div>
-                                            <h4 class="text-lg font-semibold text-gray-800 group-hover:text-primary mb-2">
+                                            <h4 class="text-lg font-semibold text-gray-800 group-hover:text-primary mb-2 line-clamp-2" title="تصميم الملحقات المبتكر من WAFU Brothers: كسر اختناقات اختبار عدم نفاذ الهواء وضمان الاستقرار">
                                                 تصميم الملحقات المبتكر من WAFU Brothers: كسر اختناقات اختبار عدم نفاذ الهواء
                                                 وضمان الاستقرار
                                             </h4>
@@ -1137,7 +1160,7 @@
                                             <div class="flex items-center mb-2">
                                                 <span class="text-xs text-gray-400">يوليو 6, 2025</span>
                                             </div>
-                                            <h4 class="text-lg font-semibold text-gray-800 group-hover:text-primary mb-2">
+                                            <h4 class="text-lg font-semibold text-gray-800 group-hover:text-primary mb-2 line-clamp-2" title="حلول اختبار عدم نفاذ الهواء لجميع السيناريوهات: حماية حاجز مراقبة الجودة النهائي">
                                                 حلول اختبار عدم نفاذ الهواء لجميع السيناريوهات: حماية حاجز مراقبة الجودة
                                                 النهائي
                                             </h4>
@@ -1167,7 +1190,7 @@
                                             <div class="flex items-center mb-2">
                                                 <span class="text-xs text-gray-400">مايو 12, 2025</span>
                                             </div>
-                                            <h4 class="text-lg font-semibold text-gray-800 group-hover:text-primary mb-2">
+                                            <h4 class="text-lg font-semibold text-gray-800 group-hover:text-primary mb-2 line-clamp-2" title="التغلب على حواجز الحرارة والضوضاء: تحقق WAFU Brothers من اختبارات الإحكام الذكية غير المدمرة">
                                                 التغلب على حواجز الحرارة والضوضاء: تحقق WAFU Brothers من اختبارات الإحكام
                                                 الذكية غير المدمرة
                                             </h4>
@@ -1185,7 +1208,7 @@
     
                             </div>
                         </div>
-    
+                    </div>
                     </div>
                 </div>
         </section>
@@ -1365,6 +1388,69 @@
     </button>
     <script src="./js/tailwind.config.js"></script>
     <script src="./js/script.js"></script>
+    <script>
+        document.addEventListener('DOMContentLoaded', function () {
+            const categoryMap = {
+                knowledge: [1, 2, 5, 8, 9, 10, 11, 12, 15, 17, 19, 21, 23, 25, 26, 27, 28, 29],
+                selection: [3, 6, 13, 14, 16, 18, 20, 22, 24, 32],
+                qa: [4, 7, 30, 31, 33]
+            };
+            const standaloneArticleCategories = {
+                './faq/Medical-gas-valve.html': 'knowledge',
+                './faq/airtightness-analysis.html': 'knowledge'
+            };
+            const articleList = document.getElementById('article-list');
+            const filterButtons = document.querySelectorAll('.article-filter');
+            const status = document.getElementById('article-filter-status');
+            if (!articleList || !filterButtons.length || !status) return;
+
+            const articles = Array.from(articleList.querySelectorAll(':scope > a[href]'));
+            const categoryNames = {
+                all: 'جميع المقالات',
+                knowledge: 'المعرفة الأساسية',
+                selection: 'اختيار المعدات',
+                qa: 'أسئلة وأجوبة'
+            };
+
+            articles.forEach(function (article) {
+                const href = article.getAttribute('href');
+                const match = href.match(/T-art-(\d+)\.html/);
+                if (!match) {
+                    article.dataset.category = standaloneArticleCategories[href] || 'knowledge';
+                    return;
+                }
+                const articleNumber = Number(match[1]);
+                article.dataset.category = Object.keys(categoryMap).find(function (key) {
+                    return categoryMap[key].includes(articleNumber);
+                }) || 'knowledge';
+            });
+
+            function setActiveFilter(selectedCategory) {
+                let visibleCount = 0;
+                articles.forEach(function (article) {
+                    const shouldShow = selectedCategory === 'all' || article.dataset.category === selectedCategory;
+                    article.classList.toggle('hidden', !shouldShow);
+                    if (shouldShow) visibleCount += 1;
+                });
+                filterButtons.forEach(function (button) {
+                    const isActive = button.dataset.articleFilter === selectedCategory;
+                    button.setAttribute('aria-pressed', String(isActive));
+                    button.classList.toggle('bg-primary', isActive);
+                    button.classList.toggle('border-primary', isActive);
+                    button.classList.toggle('text-white', isActive);
+                    button.classList.toggle('bg-white', !isActive);
+                    button.classList.toggle('border-gray-200', !isActive);
+                    button.classList.toggle('text-gray-600', !isActive);
+                });
+                status.textContent = categoryNames[selectedCategory] + ': ' + visibleCount + ' مقالة';
+            }
+
+            filterButtons.forEach(function (button) {
+                button.addEventListener('click', function () { setActiveFilter(button.dataset.articleFilter); });
+            });
+            setActiveFilter('all');
+        });
+    </script>
     <script src="https://cdn.jsdelivr.net/npm/emailjs-com@3/dist/email.min.js"></script>
 </body>
 <script src="/js/ar.js"></script>

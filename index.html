@@ -102,6 +102,34 @@
                 height: 36px;
             }
         }
+
+        .tech-library { margin-top: 3rem; padding-top: 3rem; border-top: 1px solid #e5e7eb; }
+        .tech-library__header { display: flex; align-items: flex-end; justify-content: space-between; gap: 2rem; margin-bottom: 1.75rem; }
+        .tech-library__eyebrow { display: inline-flex; align-items: center; gap: 0.5rem; margin-bottom: 0.75rem; color: #2563eb; font-size: 0.75rem; font-weight: 700; letter-spacing: 0; }
+        .tech-library__eyebrow::before { width: 1.75rem; height: 2px; background: #2563eb; content: ""; }
+        .tech-library__intro { max-width: 42rem; color: #6b7280; line-height: 1.75; }
+        .tech-library__all { display: inline-flex; flex: 0 0 auto; align-items: center; gap: 0.6rem; color: #1d4ed8; font-weight: 700; }
+        .tech-library__all:hover { color: #1e40af; }
+        .tech-library__grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.25rem; }
+        .tech-article { --article-accent: #2563eb; --article-soft: #eff6ff; display: grid; grid-template-columns: minmax(190px, 41%) minmax(0, 1fr); min-height: 270px; overflow: hidden; border: 1px solid #e5e7eb; border-top: 3px solid var(--article-accent); border-radius: 8px; background: #fff; box-shadow: 0 10px 28px rgba(15, 23, 42, 0.06); transition: transform 250ms ease, box-shadow 250ms ease, border-color 250ms ease; }
+        .tech-article:hover { transform: translateY(-3px); border-color: #cbd5e1; border-top-color: var(--article-accent); box-shadow: 0 18px 38px rgba(15, 23, 42, 0.11); }
+        .tech-article--qa { --article-accent: #0891b2; --article-soft: #ecfeff; }
+        .tech-article--selection { --article-accent: #d97706; --article-soft: #fffbeb; }
+        .tech-article--service { --article-accent: #059669; --article-soft: #ecfdf5; }
+        .tech-article__media { position: relative; min-height: 100%; overflow: hidden; background: #e5e7eb; }
+        .tech-article__media::after { position: absolute; inset: 0; background: linear-gradient(180deg, transparent 55%, rgba(15, 23, 42, 0.32)); content: ""; pointer-events: none; }
+        .tech-article__media img { width: 100%; height: 100%; object-fit: cover; transition: transform 500ms ease; }
+        .tech-article:hover .tech-article__media img { transform: scale(1.04); }
+        .tech-article__step { position: absolute; right: 1rem; bottom: 1rem; z-index: 1; color: #fff; font-size: 0.75rem; font-weight: 700; }
+        .tech-article__body { display: flex; min-width: 0; flex-direction: column; padding: 1.4rem; }
+        .tech-article__category { display: inline-flex; align-self: flex-start; align-items: center; gap: 0.45rem; margin-bottom: 0.8rem; padding: 0.35rem 0.65rem; border-radius: 999px; background: var(--article-soft); color: var(--article-accent); font-size: 0.75rem; font-weight: 700; }
+        .tech-article__title { margin-bottom: 0.65rem; color: #111827; font-size: 1.05rem; font-weight: 700; line-height: 1.55; }
+        .tech-article__title a:hover { color: var(--article-accent); }
+        .tech-article__summary { display: -webkit-box; overflow: hidden; margin-bottom: 1rem; color: #6b7280; font-size: 0.875rem; line-height: 1.7; -webkit-box-orient: vertical; -webkit-line-clamp: 3; }
+        .tech-article__footer { display: flex; align-items: center; justify-content: flex-end; margin-top: auto; padding-top: 0.9rem; border-top: 1px solid #f1f5f9; color: #9ca3af; font-size: 0.75rem; }
+        .tech-article__link { color: var(--article-accent); font-size: 0.875rem; font-weight: 700; white-space: nowrap; }
+        @media (max-width: 1100px) { .tech-article { grid-template-columns: 1fr; } .tech-article__media { min-height: 190px; max-height: 190px; } }
+        @media (max-width: 767px) { .tech-library { margin-top: 2.25rem; padding-top: 2.25rem; } .tech-library__header { display: block; } .tech-library__all { margin-top: 1rem; } .tech-library__grid { grid-template-columns: 1fr; } .tech-article__media { min-height: 180px; max-height: 180px; } }
     </style>
 
     <!-- 规范链接 -->
@@ -1500,141 +1528,76 @@
                 </div>
             </div>
         </section>
+        <!-- 技术文章 -->
         <section class="py-16 bg-white">
             <div class="container mx-auto px-4">
-                <!-- 标题区域 -->
                 <div class="text-center mb-12">
                     <h2 class="text-[clamp(1.8rem,3vw,2.5rem)] font-bold text-primary">رؤى الصناعة</h2>
-                    <p class="text- text-white bg-primary pb-4 pt-4 mt-2 font-bold text-xl">
-                        تعمل شركة WAFU Brothers بعمق في مجال أجهزة اختبار الإحكام الهوائي منذ 17 عامًا، وهي مزود رائد لحلول الإحكام في هذا المجال،<br />
-                        وقد أصبحت الآن علامة تجارية معروفة لأجهزة اختبار الإحكام الهوائي محليًا ودوليًا.
-                    </p>
+                    <p class="text-white bg-primary pb-4 pt-4 mt-2 font-bold text-xl">تتخصص WAFU Brothers في أجهزة اختبار إحكام الهواء منذ 18 عامًا، وتوفر حلولًا رائدة لاختبارات الإحكام لآلاف العملاء حول العالم.</p>
                 </div>
-                <!-- Content Area -->
                 <div class="grid grid-cols-1 lg:grid-cols-12 gap-8">
-                    <div class="lg:col-span-12">
-                        <h3 class="text-lg font-bold text-gray-900 pl-3 border-r-4 border-primary mb-6">
-                            التبسيط العلمي لتقنية اختبار الإحكام
-                        </h3>
-                        <p class="text-center text-white bg-primary pb-4 pt-4 mt-2 font-bold text-xl mb-4">اختيار جهاز اختبار إحكام الهواء، دليل الأسئلة والأجوبة.</p>
-                        <!-- 技术 -->
-                        <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
-                            <!-- 技术文章 4 -->
-                            <div class="bg-gray-50 rounded-xl shadow-sm overflow-hidden transition-all duration-300 hover:shadow-md">
-                                <div class="h-60 overflow-hidden">
-                                    <a href="./faq/T-art-32.html">
-                                        <img loading="lazy" src="/images/services/faq/f32/direct-vs-differential-thick-divider.jpg"
-                                            alt="مقارنة بين اختبار الضغط المباشر واختبار الضغط التفاضلي"
-                                            class="w-full h-full object-cover transition-transform duration-700 hover:scale-105">
-                                    </a>
-                                </div>
-                                <div class="p-6">
-                                    <h4 class="font-bold text-xl text-gray-900 mb-3">
-                                        <a href="./faq/T-art-32.html" class="hover:text-primary transition-colors">
-                                            كيف تختار <strong class="text-blue-600">طريقة اختبار إحكام الهواء</strong>: <strong class="text-blue-600">الضغط المباشر</strong> أم <strong class="text-blue-600">الضغط التفاضلي</strong>؟
-                                        </a>
-                                    </h4>
-                                    <p><i class="fa fa-calendar-o mr-1"></i> 12 أكتوبر 2026</p>
-                                    <p class="text-gray-600 mb-4 line-clamp-3">
-                                        عند الرغبة في شراء معدات اختبار إحكام الهواء، يتساءل كثير من العملاء: <strong style="background: linear-gradient(transparent 50%, #bfedfa 50%); border-radius: 4px;">ما الفرق بين الضغط المباشر والضغط التفاضلي؟ وأيهما ينبغي اختياره؟</strong> تستطيع الطريقتان اكتشاف التسرب، لكنهما تختلفان في المبدأ والدقة والكفاءة والتكلفة ومجالات الاستخدام.
-                                    </p>
-                                    <a href="./faq/T-art-32.html"
-                                        class="inline-flex items-center px-4 py-2 border border-primary text-primary rounded-lg hover:bg-primary hover:text-white transition-colors">
-                                        عرض المحتوى الكامل <i class="fa fa-arrow-right ml-2"></i>
-                                    </a>
-                                </div>
+                    <div id="technical-guide" class="lg:col-span-12 tech-library">
+                        <div class="tech-library__header">
+                            <div>
+                                <span class="tech-library__eyebrow">TECHNICAL GUIDE</span>
+                                <h3 class="text-2xl md:text-3xl font-bold text-gray-900 mb-3">دليل تقنيات اختبار الإحكام</h3>
+                                <p class="tech-library__intro">دليل اختيار جهاز اختبار إحكام الهواء والإجابة عن الأسئلة الشائعة.<br />انتقل من المبادئ الأساسية إلى اختيار الجهاز، ثم تقييم السعر وضمانات ما بعد البيع وفق ما يهمك الآن.</p>
                             </div>
-                            <!-- 技术文章 1 -->
-                            <div class="bg-gray-50 rounded-xl shadow-sm overflow-hidden transition-all duration-300 hover:shadow-md"> 
-                                <div class="h-60 overflow-hidden"> 
-                                    <a href="./faq/T-art-31.html"> 
-                                        <img loading="lazy" src="/images/services/faq/f31/positive-vs-negative-pressure.jpg" alt="مخطط مقارنة بين تسرب الهواء من داخل قطعة العمل إلى الخارج في اختبار الضغط الموجب ودخول الهواء الخارجي إلى داخل قطعة العمل عبر نقطة التسرب في اختبار الضغط السلبي" loading="lazy" 
-                                            class="w-full h-full object-cover transition-transform duration-700 hover:scale-105"> 
-                                    </a> 
-                                </div> 
-                                <div class="p-6"> 
-                                    <h4 class="font-bold text-xl text-gray-900 mb-3"> 
-                                        <a href="./faq/T-art-31.html" class="hover:text-primary transition-colors"> 
-
-                                            <strong class="text-blue-600">جهاز اختبار إحكام الهواء</strong> هل يمكنه أيضًا إجراء <strong class="text-blue-600">اختبار تسرب الفراغ</strong>؟ مبدأ وتطبيق <strong class="text-blue-600">اختبار الضغط السلبي</strong> بالفراغ
-                         
-                                        </a> 
-                                    </h4> 
-                                    <p><i class="fa fa-calendar-o mr-1"></i> 10 سبتمبر 2026</p> 
-                                    <p class="text-gray-600 mb-4 line-clamp-3"> 
-                                        عند الحديث عن جهاز اختبار إحكام الهواء، يعتقد الكثيرون أولًا أنه يُستخدم <strong style="background: linear-gradient(transparent 50%,  #bfedfa  50%); border-radius: 4px;">لإدخال الهواء المضغوط إلى داخل المنتج</strong>، ثم تحديد ما إذا كان المنتج يعاني من تسرب من خلال مراقبة تغير الضغط. في الواقع، بالإضافة إلى طريقة الاختبار بالضغط الموجب الشائعة، يمكن لجهاز اختبار إحكام الهواء أيضًا <strong style="background: linear-gradient(transparent 50%,  #bfedfa  50%); border-radius: 4px;">استخدام طريقة التفريغ بالضغط السلبي لإجراء اختبار تسرب الفراغ للمنتج</strong>. 
-                                    </p> 
-                                    <a href="./faq/T-art-31.html" 
-                                        class="inline-flex items-center px-4 py-2 border border-primary text-primary rounded-lg hover:bg-primary hover:text-white transition-colors"> 
-                                        عرض المحتوى الكامل <i class="fa fa-arrow-right ml-2"></i> 
-                                    </a> 
-                                </div> 
-                            </div>
-                            <!-- 技术文章 2 -->
-                            <div class="bg-gray-50 rounded-xl shadow-sm overflow-hidden transition-all duration-300 hover:shadow-md"> 
-                                <div class="h-60 overflow-hidden"> 
-                                    <a href="./faq/T-art-30.html"> 
-                                        <img loading="lazy" src="./images/services/faq/f30/immersion-leak-test.jpg" 
-                                            alt="جهاز كشف التسرب بالغمر في الماء يقوم بإدخال الهواء من أعلى الخزان إلى الداخل ومراقبة ما إذا كانت فقاعات هواء تظهر حول المنتج الموجود في الماء"  
-                                            class="w-full h-full object-cover transition-transform duration-700 hover:scale-105"> 
-                                    </a> 
-                                </div> 
-                                <div class="p-6"> 
-                                    <h4 class="font-bold text-xl text-gray-900 mb-3"> 
-                                        <a href="./faq/T-art-30.html" class="hover:text-primary transition-colors">
-
-                                            كيف يتم اختبار إحكام المنتجات <strong class="text-blue-600">المقاومة للماء</strong>؟ تحليل شامل لطرق الاختبار الشائعة والإجراءات والمعدات
-                                            المستخدمة
-                                        
-                                        </a> 
-                                    </h4> 
-                                    <p><i class="fa fa-calendar-o mr-1"></i> 11 أغسطس 2026</p> 
-                                    <p class="text-gray-600 mb-4 line-clamp-3"> 
-                                        مع تطور صناعات الإلكترونيات الاستهلاكية والسيارات والطاقة الجديدة والأجهزة الطبية والمنازل الذكية وغيرها، أصبحت المزيد من المنتجات بحاجة إلى امتلاك أداء جيد في <strong style="background: linear-gradient(transparent 50%, #bfedfa 50%); border-radius: 4px;">مقاومة الماء والغبار</strong>. وسواء كان المنتج يحقق درجة الحماية <strong style="background: linear-gradient(transparent 50%, #bfedfa 50%); border-radius: 4px;">IP67 أو IP68</strong> أو يستوفي متطلبات درجات الحماية الأخرى، فلا غنى عن هيكل إحكام موثوق. ومع ذلك، فإن الفحص الخارجي وحده لا يمكنه تحديد ما إذا كان المنتج يتمتع بالفعل بأداء جيد في الإحكام، ولذلك أصبحت <strong style="background: linear-gradient(transparent 50%, #bfedfa 50%); border-radius: 4px;">اختبارات الإحكام</strong> مرحلة مهمة لا غنى عنها في عملية إنتاج المنتجات.
-                                    </p> 
-                                    <a href="./faq/T-art-30.html" 
-                                        class="inline-flex items-center px-4 py-2 border border-primary text-primary rounded-lg hover:bg-primary hover:text-white transition-colors"> 
-                                        عرض المحتوى الكامل <i class="fa fa-arrow-right ml-2"></i> 
-                                    </a> 
-                                </div> 
-                            </div>
-                            <!-- 技术文章3 价格 售后 -->
-                            <div class="bg-gray-50 rounded-xl shadow-sm overflow-hidden transition-all duration-300 hover:shadow-md">
-                                <div class="h-60 overflow-hidden">
-                                    <a href="./faq/T-art-20.html">
-                                        <img loading="lazy" src="./images/services/faq/faq_3.jpg"
-                                            alt="خط إنتاج أجهزة اختبار إحكام الهواء من Huafu Brothers"
-                                            class="w-full h-full object-cover transition-transform duration-700 hover:scale-105">
-                                    </a>
-                                </div>
-                                <div class="p-6">
-                                    <h4 class="font-bold text-xl text-gray-900 mb-3">
-                                        <a href="./faq/T-art-20.html" class="hover:text-primary transition-colors">
-                                            لا تنظر فقط إلى <strong>السعر</strong> بعد الآن، فـ<strong class="text-blue-600">الشركة المصنعة لأجهزة
-                                                اختبار إحكام الهواء</strong> <strong>قيمتها الجوهرية</strong> هنا
-                                        </a>
-                                    </h4>
-                                    <p><i class="fa fa-calendar-o mr-1"></i> 30 ديسمبر 2025</p>
-                                    <p class="text-gray-600 mb-4 line-clamp-3">
-                                        عند شراء جهاز اختبار إحكام الهواء، يكون رد الفعل الأول لكثير من الشركات هو "<strong>كم سعر
-                                            الجهاز؟</strong>". ولكن في التطبيقات الصناعية الحقيقية، غالبًا ما يكون السعر مجرد عامل سطحي. ما يحدد
-                                        فعليًا فعالية الاختبار والتكلفة طويلة الأجل واستقرار الإنتاج هو <strong>القدرات الشاملة التي تمتلكها الشركة
-                                            المصنعة لأجهزة اختبار إحكام الهواء نفسها</strong>.
-                                    </p>
-                                    <a href="./faq/T-art-20.html"
-                                        class="inline-flex items-center px-4 py-2 border border-primary text-primary rounded-lg hover:bg-primary hover:text-white transition-colors">
-                                        عرض المحتوى الكامل <i class="fa fa-arrow-right ml-2"></i>
-                                    </a>
-                                </div>
-                            </div>
+                            <a href="/resource.html" class="tech-library__all">عرض جميع المقالات التقنية <i class="fa fa-long-arrow-left" aria-hidden="true"></i></a>
                         </div>
-                    
-                        <div class="text-right mt-6">
-                            <a href="/Allquestions.html"
-                                class="inline-flex items-center px-4 py-2 border border-primary text-primary rounded-lg hover:bg-primary hover:text-white transition-colors">
-                                عرض المزيد من المقالات التقنية
-                                <i class="fa fa-arrow-right ml-2"></i>
-                            </a>
+
+                        <div class="tech-library__grid">
+                            <article class="tech-article">
+                                <a class="tech-article__media" href="./faq/T-art-30.html" aria-label="قراءة أساسيات اختبار إحكام المنتجات المقاومة للماء">
+                                    <img loading="lazy" src="./images/services/faq/f30/immersion-leak-test.jpg" alt="اختبار إحكام المنتجات المقاومة للماء بالغمر">
+                                    <span class="tech-article__step">01 · ابدأ من هنا</span>
+                                </a>
+                                <div class="tech-article__body">
+                                    <span class="tech-article__category"><i class="fa fa-lightbulb-o" aria-hidden="true"></i> أساسيات</span>
+                                    <h4 class="tech-article__title"><a href="./faq/T-art-30.html">كيف يُختبر إحكام المنتجات المقاومة للماء؟ الطرق والخطوات والمعدات</a></h4>
+                                    <p class="tech-article__summary">تعرّف إلى اختبار الغمر واختبار إحكام الهواء، وافهم أساسيات درجات الحماية وخطوات الفحص.</p>
+                                    <div class="tech-article__footer"><a class="tech-article__link" href="./faq/T-art-30.html">افهم الأساسيات <i class="fa fa-angle-left mr-1" aria-hidden="true"></i></a></div>
+                                </div>
+                            </article>
+
+                            <article class="tech-article tech-article--qa">
+                                <a class="tech-article__media" href="./faq/T-art-31.html" aria-label="قراءة إجابات اختبار التسرب بالضغط السلبي">
+                                    <img loading="lazy" src="/images/services/faq/f31/positive-vs-negative-pressure.jpg" alt="مقارنة اختبار التسرب بالضغط الموجب والسالب">
+                                    <span class="tech-article__step">02 · أجب عن سؤالك</span>
+                                </a>
+                                <div class="tech-article__body">
+                                    <span class="tech-article__category"><i class="fa fa-question-circle-o" aria-hidden="true"></i> أسئلة شائعة</span>
+                                    <h4 class="tech-article__title"><a href="./faq/T-art-31.html">هل يستطيع جهاز اختبار الإحكام إجراء اختبار الفراغ؟ مبدأ الضغط السلبي وتطبيقاته</a></h4>
+                                    <p class="tech-article__summary">ما الفرق بين الضغط الموجب والسالب، وما المنتجات المناسبة لاختبار الفراغ؟ إجابات مركزة عن الأسئلة التقنية المتكررة.</p>
+                                    <div class="tech-article__footer"><a class="tech-article__link" href="./faq/T-art-31.html">شاهد الإجابة <i class="fa fa-angle-left mr-1" aria-hidden="true"></i></a></div>
+                                </div>
+                            </article>
+
+                            <article class="tech-article tech-article--selection">
+                                <a class="tech-article__media" href="./faq/T-art-32.html" aria-label="قراءة دليل اختيار الضغط المباشر والضغط التفاضلي">
+                                    <img loading="lazy" src="/images/services/faq/f32/direct-vs-differential-thick-divider.jpg" alt="مقارنة اختبار الإحكام بالضغط المباشر والتفاضلي">
+                                    <span class="tech-article__step">03 · حدد الحل</span>
+                                </a>
+                                <div class="tech-article__body">
+                                    <span class="tech-article__category"><i class="fa fa-sliders" aria-hidden="true"></i> اختيار الجهاز</span>
+                                    <h4 class="tech-article__title"><a href="./faq/T-art-32.html">متى تستخدم الضغط المباشر ومتى تستخدم الضغط التفاضلي؟ اختر الطريقة المناسبة</a></h4>
+                                    <p class="tech-article__summary">مقارنة مجالات الاستخدام وفق الدقة والكفاءة والتكلفة وخصائص المنتج.</p>
+                                    <div class="tech-article__footer"><a class="tech-article__link" href="./faq/T-art-32.html">ابدأ الاختيار <i class="fa fa-angle-left mr-1" aria-hidden="true"></i></a></div>
+                                </div>
+                            </article>
+
+                            <article class="tech-article tech-article--service">
+                                <a class="tech-article__media" href="./faq/T-art-33.html" aria-label="قراءة دليل أسعار أجهزة اختبار الإحكام وخدمة ما بعد البيع">
+                                    <img loading="lazy" src="./images/services/faq/faq_3.jpg" alt="إنتاج أجهزة اختبار إحكام الهواء وخدمتها لدى WAFU Brothers">
+                                    <span class="tech-article__step">04 · قيّم الشراء</span>
+                                </a>
+                                <div class="tech-article__body">
+                                    <span class="tech-article__category"><i class="fa fa-shield" aria-hidden="true"></i> السعر وخدمة ما بعد البيع</span>
+                                    <h4 class="tech-article__title"><a href="./faq/T-art-33.html">كم يبلغ سعر جهاز اختبار إحكام الهواء؟ وما ضمانات ما بعد البيع التي يجب تقييمها؟</a></h4>
+                                    <p class="tech-article__summary">عرض السعر جزء واحد من قرار الشراء؛ فكفاءة الحل وثبات الاختبار ودعم التسليم والخدمة طويلة الأجل لا تقل أهمية.</p>
+                                    <div class="tech-article__footer"><a class="tech-article__link" href="./faq/T-art-33.html">اعرف نقاط الشراء <i class="fa fa-angle-left mr-1" aria-hidden="true"></i></a></div>
+                                </div>
+                            </article>
                         </div>
                     </div>
                     <!-- 检测案例 -->
@@ -1643,6 +1606,34 @@
                             حالات الاختبار
                         </h3>
                         <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                            <!-- 案例 1 -->
+                            <div class="bg-gray-50 rounded-xl shadow-sm overflow-hidden transition-all duration-300 hover:shadow-md">
+                                <a href="./solulist/tubing/pet-bird-water-valve.html">
+                                    <img src="./images/solu/valve/petBirdWaterValve/pet-bird-water-valve.jpg" alt="اختبار إحكام صمام مياه الطيور الأليفة" loading="lazy"
+                                        class="w-full h-48 object-cover rounded-t-xl transition-transform duration-700 hover:scale-105">
+                                </a>
+                                <div class="p-6">
+                                    <!-- 标题 -->
+                                    <h4 class="font-bold text-xl text-gray-900 mb-3">
+                                        <a href="./solulist/tubing/pet-bird-water-valve.html" class="hover:text-primary transition-colors line-clamp-3" title="صمام مياه الطيور الأليفة يقطر أو يرشح؟ اختبار الإحكام هو المفتاح">
+
+                                            هل يعاني <strong class="text-blue-600">صمام مياه الطيور الأليفة</strong> من التنقيط أو الرشح؟ <strong class="text-blue-600">اختبار الإحكام</strong> هو المفتاح
+
+                                        </a>
+                                    </h4>
+                                    <p class="text-gray-500 text-sm mb-3">
+                                        16 أكتوبر 2026
+                                    </p>
+                                    <p class="text-gray-600 mb-4 line-clamp-3">
+                                        يفحص الحل قلب الصمام وحلقة الإحكام ووصلات التجميع، ويكشف التسربات الدقيقة بسرعة للحد من التنقيط البطيء وتسرب الماء أثناء النقل ومخاطر الجودة بعد تسليم الدفعات.
+                                    </p>
+                                    <a href="./solulist/tubing/pet-bird-water-valve.html"
+                                        class="inline-flex items-center px-4 py-2 border border-primary text-primary rounded-lg hover:bg-primary hover:text-white transition-colors">
+
+                                        عرض الحالة <i class="fa fa-arrow-right ml-2"></i>
+                                    </a>
+                                </div>
+                            </div>
                             <!-- 案例 2 -->
                             <div class="bg-gray-50 rounded-xl shadow-sm overflow-hidden transition-all duration-300 hover:shadow-md flex flex-col h-[505px]">
                                 <a href="./solulist/kitchen/smart-toilet-water-valve.html">
@@ -1704,34 +1695,6 @@
                                    </div>
                                     
                                 </div>
-                            </div>
-                            <!-- 案例 1 -->
-                            <div class="bg-gray-50 rounded-xl shadow-sm overflow-hidden transition-all duration-300 hover:shadow-md"> 
-                                <a href="./solulist/electronic/LED-dot-matrix-module.html"> 
-                                    <img src="images/solu/electronic/LedDotMatrixModule/LED-dot-matrix-module.jpg" alt="وحدة LED المصفوفية" loading="lazy" 
-                                        class="w-full h-48 object-cover rounded-t-xl transition-transform duration-700 hover:scale-105"> 
-                                </a> 
-                                <div class="p-6"> 
-                                    <!-- 标题 --> 
-                                    <h4 class="font-bold text-xl text-gray-900 mb-3"> 
-                                        <a href="./solulist/electronic/LED-dot-matrix-module.html" class="hover:text-primary transition-colors line-clamp-3" title="وحدة LED المصفوفية ما يجب على المصنعين معرفته: كيف يساعد اختبار إحكام الهواء في تقليل مخاطر دخول المياه"> 
-
-                                            <strong class="text-blue-600">وحدة LED المصفوفية</strong> ما يجب على المصنعين معرفته: كيف يساعد <strong class="text-blue-600">اختبار إحكام الهواء</strong> في تقليل مخاطر دخول المياه
-                  
-                                        </a> 
-                                    </h4> 
-                                    <p class="text-gray-500 text-sm mb-3"> 
-                                        3 سبتمبر 2026 
-                                    </p> 
-                                    <p class="text-gray-600 mb-4 line-clamp-3"> 
-                                        تُستخدم وحدات LED المصفوفية على نطاق واسع في شاشات عرض المعلومات، وشاشات الإعلانات الخارجية، وشاشات إرشاد حركة المرور، ومعدات العرض الصناعية، والأجهزة الذكية. تحتاج بعض المنتجات إلى <strong style="background: linear-gradient(transparent 50%,  #ffd9e4 50%); border-radius: 4px;">العمل لفترات طويلة في بيئات رطبة أو ممطرة أو ذات تغيرات كبيرة في درجات الحرارة</strong>، لذلك تؤثر قدرة غلاف الوحدة وهيكل الإحكام على مقاومة الماء بشكل مباشر في موثوقية المنتج وعمره التشغيلي. 
-                                    </p> 
-                                    <a href="./solulist/electronic/LED-dot-matrix-module.html" 
-                                        class="inline-flex items-center px-4 py-2 border border-primary text-primary rounded-lg hover:bg-primary hover:text-white transition-colors"> 
-                                        
-                                        عرض الحالة <i class="fa fa-arrow-right ml-2"></i>
-                                    </a> 
-                                </div> 
                             </div>
 
                         </div>
